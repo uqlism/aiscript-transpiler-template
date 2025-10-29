@@ -1,0 +1,21 @@
+{
+  "name": "aiscript-transpiler-template",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "deploy:bun": "bun --env-file .env aiscript-transpile deploy src/main.ts SERVER_DOMAIN PLAY_ID",
+    "deploy:npx": "dotenv -- npx aiscript-transpile deploy src/main.ts SERVER_DOMAIN PLAY_ID",
+    "deploy:npx": "dotenv -- yarn aiscript-transpile deploy src/main.ts SERVER_DOMAIN PLAY_ID"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "dotenv-cli": "^11.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "aiscript-transpiler": "git+https://github.com/uqlism/aiscript-transpiler.git"
+  }
+}
